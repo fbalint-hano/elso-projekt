@@ -1,5 +1,5 @@
 def fuggveny1():
-    print("Ez az első függvény.")
+    print("Szia! Ez az első függvény.")
 
 def fuggveny2():
     print("Ez a második függvény." )
