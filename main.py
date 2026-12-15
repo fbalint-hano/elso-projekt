@@ -1,1 +1,1 @@
-print("Sziasztok! Ez egy példa kód.")
+print("Sziasztok Ez egy példa kód.")
